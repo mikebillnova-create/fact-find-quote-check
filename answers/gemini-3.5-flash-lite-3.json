@@ -1,0 +1,106 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "run": 3,
+ "fields": {
+  "applicant1_name": {
+   "value": "Daniel Okafor",
+   "quote": "I'm Daniel Okafor.",
+   "turn": 2
+  },
+  "applicant2_name": {
+   "value": "Priya Nair",
+   "quote": "And Priya Nair.",
+   "turn": 3
+  },
+  "applicant1_dob": {
+   "value": "1991-03-03",
+   "quote": "Third of March 1991.",
+   "turn": 5
+  },
+  "applicant2_dob": {
+   "value": "1993-08-19",
+   "quote": "Mine is the nineteenth of August 1993.",
+   "turn": 6
+  },
+  "purchase_price": {
+   "value": 325000,
+   "quote": "our offer of 325,000 was accepted on Tuesday.",
+   "turn": 8
+  },
+  "deposit_savings": {
+   "value": 48000,
+   "quote": "We have 48,000 in savings",
+   "turn": 10
+  },
+  "deposit_gift": {
+   "value": 12000,
+   "quote": "and my parents are giving us 12,000 on top.",
+   "turn": 10
+  },
+  "applicant1_basic_salary": {
+   "value": 44800,
+   "quote": "It's 44,800 now.",
+   "turn": 37
+  },
+  "applicant1_overtime": {
+   "value": null,
+   "quote": null,
+   "turn": null
+  },
+  "applicant2_profit_latest": {
+   "value": 31200,
+   "quote": "the second year was 31,200 net profit.",
+   "turn": 20
+  },
+  "car_finance_monthly": {
+   "value": 219,
+   "quote": "car finance, 219 a month, two years left on it.",
+   "turn": 24
+  },
+  "missed_payments": {
+   "value": "Daniel missed a phone bill in 2024 when moving, paid it the month after",
+   "quote": "I missed a phone bill in 2024 when I moved. Paid it the month after.",
+   "turn": 27
+  },
+  "dependants": {
+   "value": "One child on the way, due in May",
+   "quote": "One on the way, due in May.",
+   "turn": 29
+  },
+  "current_rent": {
+   "value": 1350,
+   "quote": "1,350 a month.",
+   "turn": 31
+  },
+  "term_years": {
+   "value": 35,
+   "quote": "We were thinking 35, to keep the monthly payment down.",
+   "turn": 33
+  },
+  "rate_type": {
+   "value": null,
+   "quote": null,
+   "turn": null
+  },
+  "life_cover": {
+   "value": "Work death-in-service/insurance (provider and amount unconfirmed)",
+   "quote": "There's something through work, I think. I'd need to check what it is.",
+   "turn": 39
+  },
+  "retirement_age": {
+   "value": null,
+   "quote": null,
+   "turn": null
+  },
+  "nationality": {
+   "value": null,
+   "quote": null,
+   "turn": null
+  },
+  "solicitor": {
+   "value": null,
+   "quote": null,
+   "turn": null
+  }
+ }
+}

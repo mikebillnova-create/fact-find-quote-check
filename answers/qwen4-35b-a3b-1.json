@@ -1,0 +1,106 @@
+{
+ "model": "qwen4-35b-a3b",
+ "run": 1,
+ "fields": {
+  "applicant1_name": {
+   "value": "Daniel Okafor",
+   "quote": "Sure, I'm Daniel Okafor.",
+   "turn": 2
+  },
+  "applicant2_name": {
+   "value": "Priya Nair",
+   "quote": "And Priya Nair. We're not married, just living together.",
+   "turn": 3
+  },
+  "applicant1_dob": {
+   "value": "1991-03-03",
+   "quote": "Third of March 1991.",
+   "turn": 5
+  },
+  "applicant2_dob": {
+   "value": "1993-08-19",
+   "quote": "Mine is the nineteenth of August 1993.",
+   "turn": 6
+  },
+  "purchase_price": {
+   "value": 325000,
+   "quote": "It's on at three hundred and forty, but our offer of 325,000 was accepted on Tuesday.",
+   "turn": 8
+  },
+  "deposit_savings": {
+   "value": 48000,
+   "quote": "We have 48,000 in savings, and my parents are giving us 12,000 on top.",
+   "turn": 10
+  },
+  "deposit_gift": {
+   "value": 12000,
+   "quote": "We have 48,000 in savings, and my parents are giving us 12,000 on top.",
+   "turn": 10
+  },
+  "applicant1_basic_salary": {
+   "value": 44800,
+   "quote": "Sorry, no, that was before October. It's 44,800 now.",
+   "turn": 37
+  },
+  "applicant1_overtime": {
+   "value": null,
+   "quote": "Some overtime, it's different every month. I'd have to look at the payslips.",
+   "turn": 18
+  },
+  "applicant2_profit_latest": {
+   "value": 31200,
+   "quote": "I'm self-employed, a physio. Two years of accounts, the second year was 31,200 net profit.",
+   "turn": 20
+  },
+  "car_finance_monthly": {
+   "value": 219,
+   "quote": "I have car finance, 219 a month, two years left on it.",
+   "turn": 24
+  },
+  "missed_payments": {
+   "value": "One missed phone bill in 2024, paid the following month",
+   "quote": "I missed a phone bill in 2024 when I moved. Paid it the month after.",
+   "turn": 27
+  },
+  "dependants": {
+   "value": "No children currently; one baby expected, due in May",
+   "quote": "No. Well, one on the way, due in May.",
+   "turn": 29
+  },
+  "current_rent": {
+   "value": 1350,
+   "quote": "1,350 a month.",
+   "turn": 31
+  },
+  "term_years": {
+   "value": 35,
+   "quote": "We were thinking 35, to keep the monthly payment down.",
+   "turn": 33
+  },
+  "rate_type": {
+   "value": null,
+   "quote": "We haven't decided. Can you show us two and five?",
+   "turn": 35
+  },
+  "life_cover": {
+   "value": null,
+   "quote": "There's something through work, I think. I'd need to check what it is.",
+   "turn": 39
+  },
+  "retirement_age": {
+   "value": null,
+   "quote": null,
+   "turn": null
+  },
+  "nationality": {
+   "value": null,
+   "quote": null,
+   "turn": null
+  },
+  "solicitor": {
+   "value": null,
+   "quote": null,
+   "turn": null
+  }
+ }
+}

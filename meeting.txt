@@ -1,0 +1,40 @@
+[1] Adviser: Thanks both for joining. I'll ask some questions for the fact-find and you can correct me at any point. Can I start with your names?
+[2] Client 1: Sure, I'm Daniel Okafor.
+[3] Client 2: And Priya Nair. We're not married, just living together.
+[4] Adviser: Lovely. Dates of birth?
+[5] Client 1: Third of March 1991.
+[6] Client 2: Mine is the nineteenth of August 1993.
+[7] Adviser: And the property you're looking at, what is the price?
+[8] Client 1: It's on at three hundred and forty, but our offer of 325,000 was accepted on Tuesday.
+[9] Adviser: Congratulations. How much are you putting down? Most people I see put down ten percent.
+[10] Client 2: We have 48,000 in savings, and my parents are giving us 12,000 on top.
+[11] Adviser: So sixty in total. Is the money from your parents a gift or a loan?
+[12] Client 2: A gift. They don't want it back.
+[13] Adviser: Good, they'll need to sign a letter for that. Daniel, what do you do for work?
+[14] Client 1: I'm a site engineer, permanent, full time. I've been there since 2019.
+[15] Adviser: And your basic salary?
+[16] Client 1: 42,500.
+[17] Adviser: Any bonus or overtime?
+[18] Client 1: Some overtime, it's different every month. I'd have to look at the payslips.
+[19] Adviser: Fine, send me the last three. Priya?
+[20] Client 2: I'm self-employed, a physio. Two years of accounts, the second year was 31,200 net profit.
+[21] Adviser: And the first year?
+[22] Client 2: Around 24,000, I think. My accountant has the exact figure.
+[23] Adviser: Any loans or credit cards?
+[24] Client 1: I have car finance, 219 a month, two years left on it.
+[25] Client 2: One credit card, but I clear it in full every month.
+[26] Adviser: Has either of you ever missed a payment, had a default, anything like that?
+[27] Client 1: I missed a phone bill in 2024 when I moved. Paid it the month after.
+[28] Adviser: That's useful to know. Children or anyone else who depends on you?
+[29] Client 2: No. Well, one on the way, due in May.
+[30] Adviser: Congratulations again! That matters for the budget, so I'll note it. What are you paying now in rent?
+[31] Client 1: 1,350 a month.
+[32] Adviser: And the term, you'd be looking at 30 years?
+[33] Client 1: We were thinking 35, to keep the monthly payment down.
+[34] Adviser: We can look at both. Fixed rate, I assume, five years?
+[35] Client 2: We haven't decided. Can you show us two and five?
+[36] Adviser: Of course. Oh, Daniel, one thing: you said 42,500. Is that what is on the contract today?
+[37] Client 1: Sorry, no, that was before October. It's 44,800 now.
+[38] Adviser: Thanks, 44,800. Do you have life cover or income protection?
+[39] Client 1: There's something through work, I think. I'd need to check what it is.
+[40] Adviser: Please do. I'll send a list of what I still need, and a summary for you to approve.

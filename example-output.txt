@@ -1,0 +1,21 @@
+OK       applicant1_name: Daniel Okafor   <- turn 2: "I'm Daniel Okafor." 
+OK       applicant2_name: Priya Nair   <- turn 3: "And Priya Nair." 
+OK       applicant1_dob: 1991-03-03   <- turn 5: "Third of March 1991." 
+OK       applicant2_dob: 1993-08-19   <- turn 6: "Mine is the nineteenth of August 1993." 
+OK       purchase_price: 325000   <- turn 8: "our offer of 325,000 was accepted on Tuesday." 
+OK       deposit_savings: 48000   <- turn 10: "We have 48,000 in savings" 
+OK       deposit_gift: 12000   <- turn 10: "my parents are giving us 12,000 on top." 
+OK       applicant1_basic_salary: 44800   <- turn 37: "It's 44,800 now." 
+MISSING  applicant1_overtime: not discussed or not decided 
+OK       applicant2_profit_latest: 31200   <- turn 20: "the second year was 31,200 net profit." 
+OK       car_finance_monthly: 219   <- turn 24: "I have car finance, 219 a month" 
+OK       missed_payments: Missed a phone bill in 2024 when moving, paid the month after   <- turn 27: "I missed a phone bill in 2024 when I moved. Paid it the month after." 
+OK       dependants: One child on the way, due in May   <- turn 29: "No. Well, one on the way, due in May." 
+OK       current_rent: 1350   <- turn 31: "1,350 a month." 
+OK       term_years: 35   <- turn 33: "We were thinking 35, to keep the monthly payment down." 
+MISSING  rate_type: not discussed or not decided 
+MISSING  life_cover: client was not sure, turn 39: "There's something through work, I think. I'd need to check what it is."    [model was wrong]
+MISSING  retirement_age: not discussed or not decided 
+MISSING  nationality: not discussed or not decided 
+MISSING  solicitor: not discussed or not decided 
+gemini-3.5-flash-lite {"fields":20,"modelWrong":1,"wrongStopped":1,"wrongLeft":0,"rightKept":14,"rightLost":0,"emptyRight":5}

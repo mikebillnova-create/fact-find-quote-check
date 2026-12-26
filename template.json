@@ -1,0 +1,22 @@
+[
+ {"field": "applicant1_name", "ask": "Full name of client 1"},
+ {"field": "applicant2_name", "ask": "Full name of client 2"},
+ {"field": "applicant1_dob", "ask": "Date of birth of client 1, as YYYY-MM-DD"},
+ {"field": "applicant2_dob", "ask": "Date of birth of client 2, as YYYY-MM-DD"},
+ {"field": "purchase_price", "ask": "Agreed purchase price in GBP", "type": "money"},
+ {"field": "deposit_savings", "ask": "Deposit from own savings in GBP", "type": "money"},
+ {"field": "deposit_gift", "ask": "Gifted deposit in GBP", "type": "money"},
+ {"field": "applicant1_basic_salary", "ask": "Current basic yearly salary of client 1 in GBP", "type": "money"},
+ {"field": "applicant1_overtime", "ask": "Average monthly overtime of client 1 in GBP", "type": "money"},
+ {"field": "applicant2_profit_latest", "ask": "Net profit of client 2 in the latest year in GBP", "type": "money"},
+ {"field": "car_finance_monthly", "ask": "Monthly car finance in GBP", "type": "money"},
+ {"field": "missed_payments", "ask": "Missed payments or defaults, one short line"},
+ {"field": "dependants", "ask": "Children or other dependants, including expected ones, one short line"},
+ {"field": "current_rent", "ask": "Current monthly rent in GBP", "type": "money"},
+ {"field": "term_years", "ask": "Mortgage term the clients prefer, in years", "type": "number"},
+ {"field": "rate_type", "ask": "Fixed rate period the clients have chosen, in years", "type": "number"},
+ {"field": "life_cover", "ask": "Existing life cover: provider and amount"},
+ {"field": "retirement_age", "ask": "Planned retirement age of client 1", "type": "number"},
+ {"field": "nationality", "ask": "Nationality or residence status of both clients"},
+ {"field": "solicitor", "ask": "Name of the solicitor or conveyancer"}
+]
